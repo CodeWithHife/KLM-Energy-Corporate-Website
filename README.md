@@ -1,8 +1,8 @@
-# KLM Energy — Premium Renewable Energy Web Application
+# KLM Energy — Premium Renewable Energy Corporate Web Application
 
 > **"Think Positive. Think Renewable."**
 
-A state-of-the-art, luxury renewable energy web application built for **KLM Energy**, a premier provider of solar photovoltaic systems, inverter & battery storage, solar street lighting, energy audits, and maintenance across Africa.
+A premium marketing and corporate web application built for **KLM Energy**, a leading provider of solar photovoltaic systems, inverter & battery storage, solar street lighting, energy audits, and maintenance services across Africa for residential, commercial, and industrial clients.
 
 ---
 
