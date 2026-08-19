@@ -122,7 +122,7 @@ export default function AboutPage() {
                   </div>
                   <div>
                     <h4 className="font-serif-title font-bold text-white text-base">
-                      Industrial Solar Deployment
+                 Solar Deployment
                     </h4>
                     <p className="text-xs text-[#a0b8a8] mt-0.5 font-medium">
                       Think Positive. Think Renewable.
