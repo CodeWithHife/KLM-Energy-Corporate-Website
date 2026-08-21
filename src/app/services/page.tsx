@@ -16,9 +16,12 @@ import {
   Sparkles,
   CheckCircle,
   Zap,
+  WhatsApp,
 } from "../components/Icons";
 
 export default function ServicesPage() {
+  const whatsappNumber = "2348034713400";
+
   const solarPackages = [
     {
       name: "Basic Solar Package",
@@ -30,7 +33,8 @@ export default function ServicesPage() {
         "2x 200Ah Tubular / Gel Batteries",
         "4x 300W Monocrystalline Panels",
       ],
-      link: "/quote?package=Basic",
+      whatsappMsg:
+        "Hello KLM Energy, I am interested in getting a quote for the Basic Solar Package (5kVA Pure Sine Wave Inverter + 4x Panels + 2x Batteries). Please send me the price, system details, and installation timeline.",
       badge: "Essential Power",
     },
     {
@@ -43,7 +47,8 @@ export default function ServicesPage() {
         "1x Lithium-Ion Battery (10kWh+)",
         "8x 550W Panels",
       ],
-      link: "/quote?package=Classic",
+      whatsappMsg:
+        "Hello KLM Energy, I am interested in getting a quote for the Classic Solar Package (10-15kVA Hybrid Inverter + 8x 550W Panels + Lithium Battery Storage). Please send me the price, system details, and installation timeline.",
       badge: "MOST POPULAR",
     },
     {
@@ -56,7 +61,8 @@ export default function ServicesPage() {
         "High-Density Lithium Bank (20kWh+)",
         "550W High-Output Solar Array (16+)",
       ],
-      link: "/quote?package=Enigma",
+      whatsappMsg:
+        "Hello KLM Energy, I am interested in getting a quote for the Enigma Industrial Package (20kVA+ Three-Phase Inverter + High-Density Lithium Bank + 16+ Solar Array). Please send me the price, system details, and installation timeline.",
       badge: "Heavy-Duty Industrial",
     },
   ];
@@ -281,17 +287,20 @@ export default function ServicesPage() {
                     </div>
                   </div>
 
-                  <Link
-                    href={pkg.link}
+                  <a
+                    href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(pkg.whatsappMsg)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={`w-full py-4 rounded-xl font-extrabold text-xs uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2 shadow-lg ${
                       pkg.popular
                         ? "bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] shadow-[#c9a84c]/30 hover:scale-[1.02]"
                         : "bg-[#0a2e1a] hover:bg-[#c9a84c] text-[#f8f6f0] hover:text-[#06150c] border border-[#c9a84c]/40"
                     }`}
                   >
-                    <span>Order {pkg.name.replace(" Package", "")}</span>
+                    <WhatsApp className="w-4 h-4 fill-current shrink-0" />
+                    <span>Get Quote for {pkg.name.replace(" Package", "")}</span>
                     <ArrowRight className="w-4 h-4" />
-                  </Link>
+                  </a>
                 </div>
               </ScrollReveal>
             ))}

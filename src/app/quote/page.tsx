@@ -71,6 +71,36 @@ export default function GetQuotePage() {
     }, 6000);
   };
 
+  const preEngineeredPackages = [
+    {
+      name: "Basic Solar Package",
+      capacity: "5kVA Inverter + 4x Panels + 2x Batteries",
+      description: "Ideal for apartments & small offices (TV, fans, fridge, lighting).",
+      whatsappMsg:
+        "Hello KLM Energy, I would like to get a quote for the Basic Solar Package (5kVA Inverter + 4x Panels + 2x Batteries). Please send me the price, system details, and installation timeline.",
+      badge: "5kVA Setup",
+      popular: false,
+    },
+    {
+      name: "Classic Solar Package",
+      capacity: "10kVA-15kVA Inverter + 8x 550W Panels + Lithium Bank",
+      description: "Perfect for full homes & commercial offices (ACs, pumps, freezers).",
+      whatsappMsg:
+        "Hello KLM Energy, I would like to get a quote for the Classic Solar Package (10-15kVA Hybrid Inverter + 8x 550W Panels + Lithium Battery Storage). Please send me the price, system details, and installation timeline.",
+      badge: "MOST POPULAR",
+      popular: true,
+    },
+    {
+      name: "Enigma Industrial Package",
+      capacity: "20kVA+ Three-Phase Inverter + High-Density Lithium Bank",
+      description: "Heavy-duty power for factories, estates & commercial grids.",
+      whatsappMsg:
+        "Hello KLM Energy, I would like to get a quote for the Enigma Industrial Package (20kVA+ Three-Phase Inverter + High-Density Lithium Bank + 16+ Solar Array). Please send me the price, system details, and installation timeline.",
+      badge: "20kVA+ Industrial",
+      popular: false,
+    },
+  ];
+
   return (
     <main className="min-h-screen bg-[#06150c] text-[#f8f6f0] flex flex-col overflow-x-hidden">
       <Navbar />
@@ -94,21 +124,94 @@ export default function GetQuotePage() {
           <ScrollReveal direction="up" delay={100}>
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0a2e1a]/80 border border-[#c9a84c]/40 text-xs font-bold uppercase tracking-widest text-[#c9a84c] mb-6 backdrop-blur-md shadow-lg">
               <Sparkles className="w-4 h-4 text-[#c9a84c]" />
-              <span>Instant Solar Estimator &amp; Proposal</span>
+              <span>Instant Solar Quote &amp; Proposal</span>
             </div>
           </ScrollReveal>
 
           <ScrollReveal direction="up" delay={200}>
             <h1 className="font-serif-title text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6 drop-shadow-lg">
-              Get Your <span className="text-gold-gradient">Custom Quote</span>
+              Get Your <span className="text-gold-gradient">Solar Quote</span>
             </h1>
           </ScrollReveal>
 
           <ScrollReveal direction="up" delay={300}>
             <p className="text-lg sm:text-xl text-[#d1e5d9] max-w-3xl mx-auto font-normal leading-relaxed drop-shadow-md">
-              Calculate your estimated daily power load, select a signature solar package, and send an instant quote request directly to our lead engineers.
+              Choose a pre-engineered signature solar package for an instant direct WhatsApp quote, or calculate your custom power load below.
             </p>
           </ScrollReveal>
+        </div>
+      </section>
+
+      {/* SECTION 1: Pre-Engineered Solar Packages (Direct WhatsApp Quote, No Load Selection Required) */}
+      <section className="py-16 bg-gradient-to-b from-[#06150c] via-[#0a2e1a] to-[#06150c] border-b border-white/10 relative">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <ScrollReveal direction="up" delay={100}>
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0a2e1a] border border-[#c9a84c]/30 text-xs font-bold uppercase tracking-widest text-[#c9a84c] mb-3">
+                <Zap className="w-3.5 h-3.5 text-[#c9a84c]" />
+                <span>Pre-Engineered Solar Packages</span>
+              </div>
+              <h2 className="font-serif-title text-3xl sm:text-4xl font-extrabold text-white mb-3">
+                Direct <span className="text-gold-gradient">Package Quote</span>
+              </h2>
+              <p className="text-sm sm:text-base text-[#b8d4c2]">
+                Select a package below to send a predetermined quote request directly to our lead solar engineers via WhatsApp. No load calculation needed.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {preEngineeredPackages.map((pkg, idx) => (
+              <ScrollReveal key={idx} direction="up" delay={150 + idx * 100}>
+                <div
+                  className={`p-7 rounded-3xl flex flex-col justify-between h-full transition-all duration-300 ${
+                    pkg.popular
+                      ? "bg-gradient-to-b from-[#0a2e1a] via-[#06150c] to-black border-2 border-[#c9a84c] shadow-2xl shadow-[#c9a84c]/20 scale-[1.02]"
+                      : "bg-white/[0.04] border border-white/15 hover:border-[#c9a84c]/50 shadow-xl"
+                  }`}
+                >
+                  <div>
+                    <div className="flex items-center justify-between mb-4">
+                      <span
+                        className={`text-[11px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-full border ${
+                          pkg.popular
+                            ? "bg-[#c9a84c] text-[#06150c] border-[#c9a84c] animate-pulse"
+                            : "bg-[#0a2e1a] text-[#c9a84c] border-[#c9a84c]/40"
+                        }`}
+                      >
+                        {pkg.badge}
+                      </span>
+                      <Zap className="w-5 h-5 text-[#c9a84c]" />
+                    </div>
+
+                    <h3 className="font-serif-title text-xl font-bold text-white mb-2">
+                      {pkg.name}
+                    </h3>
+                    <p className="text-xs text-[#c9a84c] font-mono font-bold mb-3">
+                      {pkg.capacity}
+                    </p>
+                    <p className="text-xs text-[#b8d4c2] leading-relaxed mb-6">
+                      {pkg.description}
+                    </p>
+                  </div>
+
+                  <a
+                    href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(pkg.whatsappMsg)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`w-full py-3.5 rounded-xl font-extrabold text-xs uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2 shadow-md ${
+                      pkg.popular
+                        ? "bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] hover:scale-[1.02]"
+                        : "bg-[#0a2e1a] hover:bg-[#c9a84c] text-[#f8f6f0] hover:text-[#06150c] border border-[#c9a84c]/40"
+                    }`}
+                  >
+                    <WhatsApp className="w-4 h-4 fill-current shrink-0" />
+                    <span>Get Quote for {pkg.name.replace(" Package", "")}</span>
+                  </a>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
         </div>
       </section>
 
