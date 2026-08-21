@@ -17,7 +17,7 @@ export default function MerchandisePage() {
         "Premium embroidered cotton polo shirt featuring signature green accents and company logo.",
       image: "/merchandise/shirt.jpeg",
       whatsappMsg: "I want to order the KLM Energy Polo Shirt",
-      btnText: "Order via WhatsApp",
+      btnText: "Order Now via WhatsApp",
       features: [
         "Premium Embroidered Cotton Fabric",
         "Signature Green Accents & Company Logo",
@@ -33,7 +33,7 @@ export default function MerchandisePage() {
         "11oz durable ceramic coffee mug with green and orange gradient branding.",
       image: "/merchandise/cupsticker.jpeg",
       whatsappMsg: "I want to order the KLM Energy Mug",
-      btnText: "Order via WhatsApp",
+      btnText: "Order Now via WhatsApp",
       features: [
         "11oz Heavyweight Durable Ceramic",
         "Green & Orange Gradient Branding",
@@ -49,7 +49,7 @@ export default function MerchandisePage() {
         "Adjustable solar-green executive baseball cap with high-density embroidered front emblem.",
       image: "/merchandise/cup stivkker.jpeg",
       whatsappMsg: "I want to order the KLM Energy Hat",
-      btnText: "Order via WhatsApp",
+      btnText: "Order Now via WhatsApp",
       features: [
         "Solar-Green Premium Executive Fabric",
         "High-Density Embroidered Front Emblem",
@@ -65,7 +65,7 @@ export default function MerchandisePage() {
         "Official 4K digital artwork and animated screensaver showcasing high-tech clean energy designs.",
       image: "/merchandise/laptopstciker.jpeg",
       whatsappMsg: "Please send me the free KLM Energy 4K Wallpaper Pack",
-      btnText: "Request via WhatsApp",
+      btnText: "Order Now via WhatsApp",
       features: [
         "Ultra HD 4K Digital Artwork (3840x2160)",
         "Animated Clean Energy Screensaver",
@@ -199,19 +199,15 @@ export default function MerchandisePage() {
                         </div>
                       </div>
 
-                      {/* Order or Request via WhatsApp Button */}
+                      {/* Order Now via WhatsApp Button — Uniform Gold Color across all cards */}
                       <a
                         href={whatsappUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className={`w-full py-4 rounded-xl font-extrabold text-xs uppercase tracking-wider shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2.5 mt-4 ${
-                          isFree
-                            ? "bg-gradient-to-r from-emerald-600 via-emerald-500 to-green-600 text-white shadow-emerald-900/30"
-                            : "bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] shadow-[#c9a84c]/30"
-                        }`}
+                        className="w-full py-4 rounded-xl font-extrabold text-xs uppercase tracking-wider bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] shadow-xl shadow-[#c9a84c]/30 hover:shadow-[#c9a84c]/50 hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2.5 mt-4"
                       >
                         <WhatsApp className="w-5 h-5 fill-current" />
-                        <span>{item.btnText}</span>
+                        <span>Order Now via WhatsApp</span>
                       </a>
 
                     </div>
