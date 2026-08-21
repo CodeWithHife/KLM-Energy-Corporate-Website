@@ -134,7 +134,7 @@ export default function Footer() {
 
         {/* Bottom Bar & Back To Top */}
         <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#a0b8a8]">
-          <p>&copy; {new Date().getFullYear()} KLM Energy. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} KLM Energy. All rights reserved. | BN: 3760788</p>
 
           <div className="flex items-center gap-6">
             <span className="text-[#c9a84c] font-semibold flex items-center gap-1.5">

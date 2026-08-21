@@ -1,68 +1,75 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ScrollReveal from "../components/ScrollReveal";
-import { Sparkles, CheckCircle, ArrowRight, WhatsApp, ShieldCheck } from "../components/Icons";
+import { Sparkles, CheckCircle, WhatsApp, ShieldCheck } from "../components/Icons";
 
 export default function MerchandisePage() {
   const merchItems = [
     {
-      id: "laptop-sticker",
-      name: "KLM Energy Official Laptop Sticker",
-      category: "Customized Sticker",
-      description:
-        "Premium vinyl, weather-resistant customized KLM Energy sticker. Waterproof, scratch-proof, and designed to display your commitment to renewable energy on your laptop or notebook.",
-      image: "/merchandise/laptopstciker.jpeg",
-      whatsappMsg: "Hello KLM Energy, I would like to order the KLM Official Laptop Sticker.",
-      features: [
-        "Waterproof & Scratch-Resistant Vinyl",
-        "High-Precision Gold & Hunter Green Print",
-        "Residue-Free Clean Peel Surface",
-      ],
-    },
-    {
-      id: "mug-sticker",
-      name: "KLM Branded Mug & Drinkware Sticker",
-      category: "Customized Sticker",
-      description:
-        "Heat-resistant, washable customized sticker tailored for coffee mugs, water flasks, and office drinkware. Features crisp gold-accented KLM Energy branding.",
-      image: "/merchandise/cupsticker.jpeg",
-      whatsappMsg: "Hello KLM Energy, I would like to order the KLM Customized Mug Sticker.",
-      features: [
-        "Dishwasher Safe & Heat Resistant",
-        "High-Adhesion Curved Surface Grip",
-        "Gold Accent KLM Energy Logo",
-      ],
-    },
-    {
-      id: "tumbler-sticker",
-      name: "KLM Executive Tumbler & Flask Sticker",
-      category: "Customized Sticker",
-      description:
-        "High-durability metallic finish sticker designed for thermal travel flasks, stainless steel tumblers, and executive office accessories.",
-      image: "/merchandise/cup stivkker.jpeg",
-      whatsappMsg: "Hello KLM Energy, I would like to order the KLM Executive Tumbler Sticker.",
-      features: [
-        "Embossed Metallic Gold Finish",
-        "Thermal & Weather Resilience",
-        "Sleek Executive Aesthetic",
-      ],
-    },
-    {
-      id: "official-tshirt",
-      name: "KLM Official Renewable Apparel T-Shirt",
+      id: "polo-shirt",
+      name: "KLM Energy Branded Polo Shirt",
+      price: "₦12,500",
       category: "Official Apparel",
       description:
-        "100% premium breathable combed cotton t-shirt featuring the official KLM Energy logo and tagline: 'Think Positive. Think Renewable.' Available in S, M, L, XL, and XXL.",
+        "Premium embroidered cotton polo shirt featuring signature green accents and company logo.",
       image: "/merchandise/shirt.jpeg",
-      whatsappMsg: "Hello KLM Energy, I would like to order the KLM Official Apparel T-Shirt.",
+      whatsappMsg: "I want to order the KLM Energy Polo Shirt",
+      btnText: "Order via WhatsApp",
       features: [
-        "100% Premium Heavyweight Cotton",
-        "Screen-Printed High-Durability Logo",
-        "Unisex Comfort Fit (All Sizes)",
+        "Premium Embroidered Cotton Fabric",
+        "Signature Green Accents & Company Logo",
+        "Comfortable Executive Fit (All Sizes Available)",
+      ],
+    },
+    {
+      id: "ceramic-mug",
+      name: "Signature Ceramic Mug",
+      price: "₦5,000",
+      category: "Branded Drinkware",
+      description:
+        "11oz durable ceramic coffee mug with green and orange gradient branding.",
+      image: "/merchandise/cupsticker.jpeg",
+      whatsappMsg: "I want to order the KLM Energy Mug",
+      btnText: "Order via WhatsApp",
+      features: [
+        "11oz Heavyweight Durable Ceramic",
+        "Green & Orange Gradient Branding",
+        "Dishwasher & Microwave Safe",
+      ],
+    },
+    {
+      id: "snapback-hat",
+      name: "KLM Energy Executive Snapback Hat",
+      price: "₦7,500",
+      category: "Executive Headwear",
+      description:
+        "Adjustable solar-green executive baseball cap with high-density embroidered front emblem.",
+      image: "/merchandise/cup stivkker.jpeg",
+      whatsappMsg: "I want to order the KLM Energy Hat",
+      btnText: "Order via WhatsApp",
+      features: [
+        "Solar-Green Premium Executive Fabric",
+        "High-Density Embroidered Front Emblem",
+        "Adjustable Rear Snapback Closure",
+      ],
+    },
+    {
+      id: "wallpaper-pack",
+      name: "4K Laptop Wallpaper & Screensaver Pack",
+      price: "FREE / Complimentary",
+      category: "Digital Collection",
+      description:
+        "Official 4K digital artwork and animated screensaver showcasing high-tech clean energy designs.",
+      image: "/merchandise/laptopstciker.jpeg",
+      whatsappMsg: "Please send me the free KLM Energy 4K Wallpaper Pack",
+      btnText: "Request via WhatsApp",
+      features: [
+        "Ultra HD 4K Digital Artwork (3840x2160)",
+        "Animated Clean Energy Screensaver",
+        "100% Free / Complimentary Download",
       ],
     },
   ];
@@ -90,19 +97,19 @@ export default function MerchandisePage() {
           <ScrollReveal direction="up" delay={100}>
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0a2e1a]/80 border border-[#c9a84c]/40 text-xs font-bold uppercase tracking-widest text-[#c9a84c] mb-6 backdrop-blur-md shadow-lg">
               <Sparkles className="w-4 h-4 text-[#c9a84c]" />
-              <span>Official KLM Energy Store</span>
+              <span>Authentic Branded Collection</span>
             </div>
           </ScrollReveal>
 
           <ScrollReveal direction="up" delay={200}>
             <h1 className="font-serif-title text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6 drop-shadow-lg">
-              Official <span className="text-gold-gradient">Merchandise</span>
+              Official <span className="text-gold-gradient">KLM Energy Merchandise</span>
             </h1>
           </ScrollReveal>
 
           <ScrollReveal direction="up" delay={300}>
             <p className="text-lg sm:text-xl text-[#d1e5d9] max-w-3xl mx-auto font-normal leading-relaxed drop-shadow-md">
-              Show your support for clean energy with our official customized KLM stickers, branded drinkware stickers, and premium renewable apparel.
+              Show your support for clean renewable energy with authentic branded apparel and gear.
             </p>
           </ScrollReveal>
         </div>
@@ -116,13 +123,13 @@ export default function MerchandisePage() {
             <div className="text-center max-w-3xl mx-auto mb-16">
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0a2e1a] border border-[#c9a84c]/30 text-xs font-bold uppercase tracking-widest text-[#c9a84c] mb-4">
                 <ShieldCheck className="w-3.5 h-3.5" />
-                <span>Custom Branded Collection</span>
+                <span>Authentic Gear &amp; Apparel</span>
               </div>
               <h2 className="font-serif-title text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-4">
-                Customized <span className="text-gold-gradient">Stickers &amp; Merch</span>
+                Official <span className="text-gold-gradient">Brand Store</span>
               </h2>
               <p className="text-base sm:text-lg text-[#b8d4c2]">
-                Order directly via WhatsApp for instant delivery and customization options.
+                Order physical branded merchandise or request complimentary digital packs directly via WhatsApp.
               </p>
             </div>
           </ScrollReveal>
@@ -131,6 +138,7 @@ export default function MerchandisePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
             {merchItems.map((item, idx) => {
               const whatsappUrl = `https://wa.me/2348034713400?text=${encodeURIComponent(item.whatsappMsg)}`;
+              const isFree = item.price.includes("FREE");
               return (
                 <ScrollReveal key={item.id} direction="up" delay={150 + idx * 100}>
                   <div className="group rounded-3xl overflow-hidden bg-gradient-to-b from-white/10 to-white/[0.02] border border-white/15 hover:border-[#c9a84c]/60 shadow-2xl transition-all duration-500 hover:-translate-y-1 flex flex-col justify-between h-full">
@@ -152,14 +160,28 @@ export default function MerchandisePage() {
                       <div className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-[#06150c]/90 border border-[#c9a84c]/50 text-xs font-bold text-[#c9a84c] shadow-md">
                         {item.category}
                       </div>
+
+                      {/* Price Badge */}
+                      <div
+                        className={`absolute top-4 right-4 px-4 py-1.5 rounded-full text-xs font-extrabold shadow-lg backdrop-blur-md border ${
+                          isFree
+                            ? "bg-emerald-500 text-white border-emerald-400 animate-pulse"
+                            : "bg-[#c9a84c] text-[#06150c] border-[#c9a84c]"
+                        }`}
+                      >
+                        {item.price}
+                      </div>
                     </div>
 
                     {/* Content */}
                     <div className="p-7 sm:p-8 flex flex-col justify-between flex-1 space-y-6">
                       <div>
-                        <h3 className="font-serif-title text-2xl font-bold text-white mb-3 group-hover:text-[#e8d28a] transition-colors">
-                          {item.name}
-                        </h3>
+                        <div className="flex items-center justify-between mb-2">
+                          <h3 className="font-serif-title text-2xl font-bold text-white group-hover:text-[#e8d28a] transition-colors">
+                            {item.name}
+                          </h3>
+                        </div>
+
                         <p className="text-sm text-[#b8d4c2] leading-relaxed mb-6 font-normal">
                           {item.description}
                         </p>
@@ -177,15 +199,19 @@ export default function MerchandisePage() {
                         </div>
                       </div>
 
-                      {/* Add to WhatsApp Order Button */}
+                      {/* Order or Request via WhatsApp Button */}
                       <a
                         href={whatsappUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="w-full py-4 rounded-xl bg-gradient-to-r from-emerald-600 via-emerald-500 to-green-600 hover:from-emerald-500 hover:to-green-500 text-white font-extrabold text-xs uppercase tracking-wider shadow-xl shadow-emerald-900/30 hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2.5 mt-4"
+                        className={`w-full py-4 rounded-xl font-extrabold text-xs uppercase tracking-wider shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2.5 mt-4 ${
+                          isFree
+                            ? "bg-gradient-to-r from-emerald-600 via-emerald-500 to-green-600 text-white shadow-emerald-900/30"
+                            : "bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] shadow-[#c9a84c]/30"
+                        }`}
                       >
                         <WhatsApp className="w-5 h-5 fill-current" />
-                        <span>Order via WhatsApp (+234 803 471 3400)</span>
+                        <span>{item.btnText}</span>
                       </a>
 
                     </div>
@@ -207,7 +233,7 @@ export default function MerchandisePage() {
               Need Bulk Customized Merchandise for Your Organization?
             </h2>
             <p className="text-base text-[#b8d4c2] max-w-2xl mx-auto mb-8">
-              We provide bulk customized stickers, corporate drinkware, and official team apparel tailored for corporate events, clean energy campaigns, and client gifts.
+              We provide bulk customized polo shirts, executive caps, ceramic drinkware, and official team gear tailored for corporate events, clean energy campaigns, and client gifts.
             </p>
             <a
               href="https://wa.me/2348034713400?text=Hello%20KLM%20Energy,%20I%20would%20like%20to%20inquire%20about%20bulk%20customized%20merchandise."
