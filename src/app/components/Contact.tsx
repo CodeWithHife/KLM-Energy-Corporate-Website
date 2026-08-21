@@ -140,10 +140,10 @@ export default function Contact() {
                   </div>
                   <div>
                     <span className="text-xs font-bold uppercase text-[#c9a84c] tracking-wider block">
-                      Headquarters
+                      Branches
                     </span>
                     <p className="text-base font-bold text-white mt-0.5">
-                      Lagos, Nigeria
+                      Lagos & Abeokuta
                     </p>
                     <span className="text-xs text-[#a0b8a8]">Serving Pan-African Communities</span>
                   </div>
@@ -155,7 +155,7 @@ export default function Contact() {
             <div className="p-5 rounded-2xl bg-[#0a2e1a]/80 border border-[#c9a84c]/30 flex items-center gap-4 mt-6">
               <CheckCircle className="w-7 h-7 text-[#c9a84c] shrink-0" />
               <p className="text-xs text-[#b8d4c2] font-medium leading-relaxed">
-                Free initial solar load consultation & 25-year performance warranty on all solar panels.
+                Free initial solar load consultation & Tier-1 solar panel performance warranty.
               </p>
             </div>
           </div>
@@ -194,7 +194,7 @@ export default function Contact() {
                     <input
                       type="text"
                       required
-                      placeholder="e.g. Tunde Balogun"
+                      placeholder="e.g. Olatunde Musa Okechukwu"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-gray-400 focus:outline-none focus:border-[#c9a84c] transition-all text-sm"

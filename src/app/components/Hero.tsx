@@ -51,19 +51,19 @@ export default function Hero() {
 
             {/* Hero CTAs */}
             <ScrollReveal direction="up" delay={300} className="w-full sm:w-auto">
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto mb-10">
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 w-full sm:w-auto mb-10">
                 <Link
                   href="/quote"
-                  className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] font-extrabold text-sm uppercase tracking-wider shadow-xl shadow-[#c9a84c]/30 hover:shadow-[#c9a84c]/60 hover:scale-[1.03] active:scale-[0.98] transition-all duration-300 group"
+                  className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-xl shadow-[#c9a84c]/30 hover:shadow-[#c9a84c]/60 hover:scale-[1.03] active:scale-[0.98] transition-all duration-300 group text-center"
                 >
-                  <Zap className="w-4 h-4 fill-current transition-transform duration-300 group-hover:scale-110" />
+                  <Zap className="w-4 h-4 fill-current transition-transform duration-300 group-hover:scale-110 shrink-0" />
                   <span>Get Started</span>
-                  <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+                  <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 shrink-0" />
                 </Link>
 
                 <Link
                   href="/#services"
-                  className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#0a2e1a]/70 hover:bg-[#0a2e1a] text-[#f8f6f0] border border-[#c9a84c]/40 hover:border-[#c9a84c] font-bold text-sm tracking-wide backdrop-blur-md shadow-xl hover:scale-[1.02] transition-all duration-300"
+                  className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#0a2e1a]/70 hover:bg-[#0a2e1a] text-[#f8f6f0] border border-[#c9a84c]/40 hover:border-[#c9a84c] font-bold text-xs sm:text-sm tracking-wide backdrop-blur-md shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 text-center"
                 >
                   <span>Explore Solutions</span>
                 </Link>
@@ -110,14 +110,14 @@ export default function Hero() {
                 <div className="group relative p-5 rounded-2xl bg-gradient-to-b from-white/15 to-white/5 backdrop-blur-xl border border-white/15 hover:border-[#c9a84c]/60 transition-all duration-300 shadow-xl hover:scale-[1.03]">
                   <div className="flex items-center justify-between mb-1">
                     <span className="font-serif-title text-3xl sm:text-4xl font-extrabold text-[#c9a84c] group-hover:text-[#e8d28a] transition-colors">
-                      3+
+                      5+
                     </span>
                     <div className="w-8 h-8 rounded-xl bg-[#c9a84c]/20 flex items-center justify-center border border-[#c9a84c]/30">
                       <Sparkles className="w-4 h-4 text-[#c9a84c]" />
                     </div>
                   </div>
                   <span className="text-xs sm:text-sm text-[#b8d4c2] font-semibold tracking-wide block">
-                    Years Expertise
+                    Years Experience
                   </span>
                   <span className="text-[10px] text-gray-300/70 font-medium">Industry Leaders</span>
                 </div>

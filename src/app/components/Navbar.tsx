@@ -106,7 +106,7 @@ export default function Navbar() {
           <div className="flex lg:hidden items-center">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 sm:p-2.5 rounded-xl bg-black/60 text-[#f8f6f0] border border-[#c9a84c]/40 backdrop-blur-md focus:outline-none active:scale-95 transition-all"
+              className="p-2.5 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl bg-black/60 text-[#f8f6f0] border border-[#c9a84c]/40 backdrop-blur-md focus:outline-none active:scale-95 transition-all"
               aria-label="Toggle menu"
             >
               {mobileMenuOpen ? (
@@ -134,7 +134,7 @@ export default function Navbar() {
                 key={link.name}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`text-base font-semibold transition-colors py-2.5 border-b border-white/10 flex items-center justify-between ${
+                className={`text-base font-semibold transition-colors py-3 px-1 border-b border-white/10 flex items-center justify-between min-h-[44px] ${
                   isActive ? "text-[#c9a84c] font-bold" : "text-[#f8f6f0] active:text-[#c9a84c]"
                 }`}
               >
@@ -147,10 +147,10 @@ export default function Navbar() {
             <Link
               href="/quote"
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] font-extrabold text-sm uppercase tracking-wider shadow-lg shadow-[#c9a84c]/30 active:scale-98 transition-all"
+              className="w-full min-h-[48px] inline-flex items-center justify-center gap-2 py-3.5 sm:py-4 px-4 rounded-xl bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg shadow-[#c9a84c]/30 active:scale-98 transition-all"
             >
               <span>Get a Quote</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-4 h-4 shrink-0" />
             </Link>
           </div>
         </div>

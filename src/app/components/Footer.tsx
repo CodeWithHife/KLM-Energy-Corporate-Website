@@ -125,7 +125,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <MapPin className="w-4 h-4 text-[#c9a84c] shrink-0" />
-                <span>Lagos, Nigeria</span>
+                <span>Branches: Lagos & Abeokuta</span>
               </li>
             </ul>
           </div>
@@ -150,7 +150,7 @@ export default function Footer() {
             {/* Scroll to Top Trigger */}
             <button
               onClick={scrollToTop}
-              className="p-2.5 rounded-full bg-[#0a2e1a] border border-[#c9a84c]/40 text-[#c9a84c] hover:bg-[#c9a84c] hover:text-[#06150c] transition-all duration-300 shadow-md group"
+              className="p-3 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full bg-[#0a2e1a] border border-[#c9a84c]/40 text-[#c9a84c] hover:bg-[#c9a84c] hover:text-[#06150c] active:scale-95 transition-all duration-300 shadow-md group"
               aria-label="Back to top"
             >
               <ArrowUp className="w-4 h-4 group-hover:-translate-y-0.5 transition-transform" />

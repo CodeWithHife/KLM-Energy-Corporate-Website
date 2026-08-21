@@ -264,13 +264,18 @@ export default function GetQuotePage() {
                   </div>
 
                   {/* Estimator Summary Output Box */}
-                  <div className="p-5 rounded-2xl bg-gradient-to-r from-[#c9a84c]/20 via-[#0a2e1a] to-[#06150c] border border-[#c9a84c]/50 space-y-2">
-                    <div className="flex items-center justify-between text-xs text-[#b8d4c2] uppercase tracking-wider font-bold">
+                  <div className="p-6 rounded-2xl bg-gradient-to-br from-[#0a2e1a] via-[#06150c] to-[#0a2e1a] border-2 border-[#c9a84c] shadow-2xl space-y-4">
+                    <div className="flex items-center justify-between text-xs sm:text-sm text-[#b8d4c2] uppercase tracking-wider font-bold border-b border-white/10 pb-3">
                       <span>Total Estimated Peak Load</span>
-                      <span className="text-[#c9a84c] font-mono text-base">{estimatedWattage} W</span>
+                      <span className="text-[#c9a84c] font-mono text-lg sm:text-xl font-extrabold">{estimatedWattage} W</span>
                     </div>
-                    <div className="text-xs text-white font-bold">
-                      Recommended System: <span className="text-[#e8d28a] font-serif-title">{getRecommendedSystem()}</span>
+                    <div className="flex flex-col space-y-1.5 pt-1">
+                      <span className="text-xs sm:text-sm text-gray-300 font-bold uppercase tracking-wider">
+                        Recommended System Capacity:
+                      </span>
+                      <span className="text-xl sm:text-2xl lg:text-3xl font-serif-title font-extrabold text-[#c9a84c] drop-shadow-[0_2px_12px_rgba(201,168,76,0.5)]">
+                        {getRecommendedSystem()}
+                      </span>
                     </div>
                   </div>
 
@@ -350,7 +355,7 @@ export default function GetQuotePage() {
                           <input
                             type="text"
                             required
-                            placeholder="e.g. Tunde Balogun"
+                            placeholder="e.g. Olatunde Musa Okechukwu"
                             value={fullName}
                             onChange={(e) => setFullName(e.target.value)}
                             className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-gray-400 focus:outline-none focus:border-[#c9a84c] transition-all text-sm"

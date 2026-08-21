@@ -64,9 +64,9 @@ export default function AboutPage() {
           >
             <source src="/aboutvideo/abtvid 3.mp4" type="video/mp4" />
           </video>
-          {/* Hunter Green Luxury Gradient Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#06150c]/95 via-[#0a2e1a]/85 to-[#06150c]/90" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#06150c] via-transparent to-black/60" />
+          {/* Hunter Green Luxury Gradient Overlay — Lightened so video shows clearly */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#06150c]/50 via-[#0a2e1a]/25 to-[#06150c]/40" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#06150c] via-transparent to-black/30" />
         </div>
 
         <div className="relative z-10 max-w-5xl mx-auto px-4 text-center">

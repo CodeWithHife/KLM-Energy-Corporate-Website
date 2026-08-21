@@ -12,28 +12,43 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="relative py-24 lg:py-32 bg-gradient-to-b from-[#06150c] via-[#0a2e1a] to-[#06150c] text-[#f8f6f0] overflow-hidden">
+    <section id="about" className="relative py-24 lg:py-32 bg-[#06150c] text-[#f8f6f0] overflow-hidden">
+      {/* Lightened Background Video Overlay so video is clearly visible */}
+      <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none opacity-45">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="w-full h-full object-cover object-center scale-105"
+        >
+          <source src="/aboutvideo/abtvid 3.mp4" type="video/mp4" />
+        </video>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#06150c]/50 via-[#0a2e1a]/25 to-[#06150c]/40" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#06150c] via-transparent to-[#06150c]/80" />
+      </div>
+
       {/* Background ambient lighting */}
-      <div className="absolute top-1/2 left-0 w-96 h-96 bg-[#c9a84c]/15 rounded-full blur-3xl pointer-events-none -translate-y-1/2 animate-pulse" />
+      <div className="absolute top-1/2 left-0 w-96 h-96 bg-[#c9a84c]/15 rounded-full blur-3xl pointer-events-none -translate-y-1/2 animate-pulse z-0" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
-          {/* Left Column — Solar Engineering Visual Showcase */}
+          {/* Left Column — Solar Engineering Visual Showcase with Video */}
           <div className="lg:col-span-5 relative">
             <ScrollReveal direction="right" delay={150}>
               <div className="relative rounded-3xl overflow-hidden border border-[#c9a84c]/40 shadow-2xl shadow-black group bg-[#0a2e1a]">
                 <div className="aspect-[4/5] relative w-full overflow-hidden bg-[#0a2e1a]">
-                  <img
-                    src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&h=1000&fit=crop&auto=format"
-                    alt="KLM Energy Solar Installation"
+                  <video
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
-                    loading="lazy"
-                    onError={(e) => {
-                      (e.target as HTMLImageElement).src = "/hero/hero.jpeg";
-                    }}
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#06150c] via-transparent to-transparent opacity-80" />
+                  >
+                    <source src="/aboutvideo/abtvid1.mp4" type="video/mp4" />
+                  </video>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#06150c]/70 via-transparent to-transparent opacity-80" />
                 </div>
               </div>
 
