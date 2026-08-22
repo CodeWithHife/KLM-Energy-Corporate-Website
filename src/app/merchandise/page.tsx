@@ -47,7 +47,7 @@ export default function MerchandisePage() {
       category: "Executive Headwear",
       description:
         "Adjustable solar-green executive baseball cap with high-density embroidered front emblem.",
-      image: "/merchandise/cup stivkker.jpeg",
+      image: "/merchandise/cap.jpeg",
       whatsappMsg: "I want to order the KLM Energy Hat",
       btnText: "Order Now via WhatsApp",
       features: [
