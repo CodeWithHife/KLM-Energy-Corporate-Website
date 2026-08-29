@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Mail, MapPin, ArrowUp, Sparkles } from "./Icons";
+import { Phone, Mail, MapPin, ArrowUp, Sparkles, Instagram } from "./Icons";
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -118,9 +118,32 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-center gap-3">
+                <Phone className="w-4 h-4 text-[#c9a84c] shrink-0" />
+                <a href="tel:2349073234803" className="hover:text-[#c9a84c] transition-colors">
+                  +234 907 323 4803
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Phone className="w-4 h-4 text-[#c9a84c] shrink-0" />
+                <a href="tel:2349044527422" className="hover:text-[#c9a84c] transition-colors">
+                  +234 904 452 7422
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-[#c9a84c] shrink-0" />
                 <a href="mailto:klmenergy06@gmail.com" className="hover:text-[#c9a84c] transition-colors">
                   klmenergy06@gmail.com
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Instagram className="w-4 h-4 text-[#c9a84c] shrink-0" />
+                <a
+                  href="https://www.instagram.com/klmenergy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#c9a84c] transition-colors"
+                >
+                  @klmenergy
                 </a>
               </li>
               <li className="flex items-center gap-3">

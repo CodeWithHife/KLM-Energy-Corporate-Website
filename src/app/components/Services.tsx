@@ -20,36 +20,42 @@ export default function Services() {
       description:
         "Custom solar PV systems engineered for maximum efficiency, long-term durability, and seamless energy production.",
       icon: Sun,
+      href: "/quote",
     },
     {
       title: "Residential, Commercial & Industrial Solar",
       description:
         "Tailored renewable power solutions for residential homes, corporate offices, retail spaces, and heavy industrial facilities.",
       icon: Building,
+      href: "/quote",
     },
     {
       title: "Inverter & Battery Backup Systems",
       description:
         "Reliable high-density lithium battery storage paired with advanced inverters for continuous, zero-downtime power.",
       icon: BatteryCharging,
+      href: "/quote",
     },
     {
       title: "Solar Street Lighting Solutions",
       description:
         "Autonomous, high-efficiency lighting for roadways, estates, campuses, and public infrastructure.",
       icon: Lightbulb,
+      href: "/quote",
     },
     {
       title: "Energy Audits & Consultancy",
       description:
         "Comprehensive energy usage assessments and strategic advisory to optimize efficiency and minimize costs.",
       icon: ClipboardCheck,
+      href: "/energy-calculator",
     },
     {
       title: "System Maintenance & Technical Support",
       description:
         "Proactive system care, routine maintenance, and 24/7 expert technical assistance to maximize system lifespan.",
       icon: Tools,
+      href: "/quote",
     },
   ];
 
@@ -106,10 +112,9 @@ export default function Services() {
                     </p>
                   </div>
 
-                  {/* Card Action Link */}
                   <div className="pt-6 mt-6 border-t border-white/10 flex items-center justify-between">
                     <Link
-                      href="/quote"
+                      href={(service as { href?: string }).href ?? "/quote"}
                       className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#c9a84c] group-hover:text-[#e8d28a] transition-colors"
                     >
                       <span>Request Quote</span>
@@ -135,7 +140,7 @@ export default function Services() {
               </p>
             </div>
             <Link
-              href="/quote"
+              href="/energy-calculator"
               className="shrink-0 px-8 py-3.5 rounded-full bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] font-extrabold text-xs uppercase tracking-wider shadow-lg hover:shadow-[#c9a84c]/40 hover:scale-105 transition-all duration-300"
             >
               Get a Quote

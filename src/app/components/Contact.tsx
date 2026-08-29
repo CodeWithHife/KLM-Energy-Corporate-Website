@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Phone, Mail, MapPin, Send, Sparkles, CheckCircle, WhatsApp } from "./Icons";
+import { Phone, Mail, MapPin, Send, Sparkles, CheckCircle, WhatsApp, Instagram } from "./Icons";
 
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
@@ -15,6 +15,11 @@ export default function Contact() {
 
   const whatsappNumber = "2348034713400";
   const displayPhone = "+234 803 471 3400";
+  const phones = [
+    { num: "2348034713400", label: "+234 803 471 3400" },
+    { num: "2349073234803", label: "+234 907 323 4803" },
+    { num: "2349044527422", label: "+234 904 452 7422" },
+  ];
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -74,7 +79,7 @@ export default function Contact() {
               </h3>
               
               <div className="space-y-4">
-                {/* Phone Card */}
+                {/* Phone Cards */}
                 <div className="flex items-start gap-4 p-4 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-[#c9a84c]/50 transition-all">
                   <div className="w-12 h-12 rounded-xl bg-[#c9a84c]/20 flex items-center justify-center shrink-0 border border-[#c9a84c]/30 text-[#c9a84c]">
                     <Phone className="w-6 h-6" />
@@ -83,12 +88,15 @@ export default function Contact() {
                     <span className="text-xs font-bold uppercase text-[#c9a84c] tracking-wider block">
                       Call Us Direct
                     </span>
-                    <a
-                      href={`tel:${whatsappNumber}`}
-                      className="text-base font-bold text-white hover:text-[#e8d28a] transition-colors mt-0.5 block"
-                    >
-                      {displayPhone}
-                    </a>
+                    {phones.map((p) => (
+                      <a
+                        key={p.num}
+                        href={`tel:${p.num}`}
+                        className="text-sm font-bold text-white hover:text-[#e8d28a] transition-colors mt-0.5 block"
+                      >
+                        {p.label}
+                      </a>
+                    ))}
                     <span className="text-xs text-[#a0b8a8]">Mon - Sat: 8:00 AM - 6:00 PM</span>
                   </div>
                 </div>
@@ -130,6 +138,27 @@ export default function Contact() {
                       klmenergy06@gmail.com
                     </a>
                     <span className="text-xs text-[#a0b8a8]">Fast response within 2 hours</span>
+                  </div>
+                </div>
+
+                {/* Instagram Card */}
+                <div className="flex items-start gap-4 p-4 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-[#c9a84c]/50 transition-all">
+                  <div className="w-12 h-12 rounded-xl bg-[#c9a84c]/20 flex items-center justify-center shrink-0 border border-[#c9a84c]/30 text-[#c9a84c]">
+                    <Instagram className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <span className="text-xs font-bold uppercase text-[#c9a84c] tracking-wider block">
+                      Instagram
+                    </span>
+                    <a
+                      href="https://www.instagram.com/klmenergy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-base font-bold text-white hover:text-[#e8d28a] transition-colors mt-0.5 block"
+                    >
+                      @klmenergy
+                    </a>
+                    <span className="text-xs text-[#a0b8a8]">Follow us for solar updates</span>
                   </div>
                 </div>
 
