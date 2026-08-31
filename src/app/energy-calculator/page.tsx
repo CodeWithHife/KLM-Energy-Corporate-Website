@@ -66,7 +66,7 @@ const applianceGroups = [
       { id: "tv_32", name: 'TV – 32"', watts: 40 },
       { id: "tv_43", name: 'TV – 43" Smart TV', watts: 80 },
       { id: "tv_55", name: 'TV – 55" Smart TV', watts: 120 },
-      { id: "decoder", name: "DSTV / Decoder", watts: 20 },
+      { id: "decoder", name: "Decoder", watts: 20 },
       { id: "laptop", name: "Laptop", watts: 65 },
       { id: "desktop", name: "Desktop PC + Monitor", watts: 250 },
       { id: "phone_charger", name: "Phone Charger", watts: 10 },

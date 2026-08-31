@@ -125,7 +125,7 @@ export default function AboutPage() {
                  Solar Deployment
                     </h4>
                     <p className="text-xs text-[#a0b8a8] mt-0.5 font-medium">
-                      Think Positive. Think Renewable.
+                      Think Positive. Think Renewable Energy.
                     </p>
                   </div>
                 </div>

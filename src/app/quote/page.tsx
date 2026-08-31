@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import Image from "next/image";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -14,6 +15,7 @@ import {
 } from "../components/Icons";
 
 export default function GetQuotePage() {
+  const router = useRouter();
   const [selectedPackage, setSelectedPackage] = useState("Classic Solar Package (10-15kVA)");
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
@@ -224,7 +226,14 @@ export default function GetQuotePage() {
                     </label>
                     <select
                       value={selectedPackage}
-                      onChange={(e) => setSelectedPackage(e.target.value)}
+                      onChange={(e) => {
+                        const val = e.target.value;
+                        if (val === "Energy Audit & Consultancy") {
+                          router.push("/energy-calculator");
+                          return;
+                        }
+                        setSelectedPackage(val);
+                      }}
                       className="w-full px-4 py-3.5 rounded-xl bg-[#0a2e1a] border border-white/20 text-white font-medium focus:outline-none focus:border-[#c9a84c] transition-all text-sm"
                     >
                       <option value="Basic Solar Package (5kVA)">Basic Solar Package (5kVA Inverter + 4 Panels)</option>
@@ -233,7 +242,7 @@ export default function GetQuotePage() {
                       <option value="Custom Residential Solar Rooftop">Custom Residential Solar Rooftop</option>
                       <option value="Commercial & Industrial Solar Grid">Commercial & Industrial Solar Grid</option>
                       <option value="Solar Street Lighting Solution">Solar Street Lighting Solution</option>
-                      <option value="Energy Audit & Consultancy">Energy Audit & Consultancy</option>
+                      <option value="Energy Audit & Consultancy">Energy Audit & Consultancy (Opens Energy Load Calculator)</option>
                     </select>
                   </div>
 

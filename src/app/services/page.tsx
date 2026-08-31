@@ -405,15 +405,13 @@ export default function ServicesPage() {
                     ))}
                   </div>
 
-                  <ScrollReveal direction="up" delay={500}>
                     <Link
-                      href="/contact"
+                      href={service.id === "energy-audits" ? "/energy-calculator" : "/quote"}
                       className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] font-extrabold text-xs uppercase tracking-wider shadow-xl shadow-[#c9a84c]/20 hover:shadow-[#c9a84c]/40 hover:scale-105 transition-all duration-300"
                     >
-                      <span>Request Quote For This Service</span>
+                      <span>{service.id === "energy-audits" ? "Calculate Your Energy Load" : "Request Quote For This Service"}</span>
                       <ArrowRight className="w-4 h-4" />
                     </Link>
-                  </ScrollReveal>
                 </div>
               </div>
             );

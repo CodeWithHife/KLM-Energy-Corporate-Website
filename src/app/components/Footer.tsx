@@ -36,7 +36,7 @@ export default function Footer() {
                   KLM <span className="text-[#c9a84c]">Energy</span>
                 </span>
                 <span className="text-[10px] font-semibold tracking-widest text-[#a0b8a8] uppercase -mt-0.5">
-                  Think Positive. Think Renewable.
+                  Think Positive. Think Renewable Energy.
                 </span>
               </div>
             </Link>

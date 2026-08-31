@@ -1,9 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { Phone, Mail, MapPin, Send, Sparkles, CheckCircle, WhatsApp, Instagram } from "./Icons";
 
 export default function Contact() {
+  const router = useRouter();
   const [submitted, setSubmitted] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
@@ -266,7 +268,14 @@ export default function Contact() {
                     </label>
                     <select
                       value={formData.service}
-                      onChange={(e) => setFormData({ ...formData, service: e.target.value })}
+                      onChange={(e) => {
+                        const val = e.target.value;
+                        if (val === "Energy Audit & Consultancy") {
+                          router.push("/energy-calculator");
+                          return;
+                        }
+                        setFormData({ ...formData, service: val });
+                      }}
                       className="w-full px-4 py-3 rounded-xl bg-[#0a2e1a] border border-white/15 text-white focus:outline-none focus:border-[#c9a84c] transition-all text-sm"
                     >
                       <option value="Basic Solar Package (5kVA)">Basic Solar Package (5kVA)</option>
@@ -276,7 +285,7 @@ export default function Contact() {
                       <option value="Commercial & Industrial Solar">Commercial & Industrial Solar</option>
                       <option value="Inverter & Battery Backup">Inverter & Battery Backup</option>
                       <option value="Solar Street Lighting">Solar Street Lighting</option>
-                      <option value="Energy Audit & Consultancy">Energy Audit & Consultancy</option>
+                      <option value="Energy Audit & Consultancy">Energy Audit & Consultancy (Opens Energy Load Calculator)</option>
                     </select>
                   </div>
                 </div>

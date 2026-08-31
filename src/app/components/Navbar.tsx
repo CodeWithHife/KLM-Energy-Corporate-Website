@@ -37,15 +37,14 @@ export default function Navbar() {
   return (
     <header
       suppressHydrationWarning
-      className={`fixed top-0 left-0 right-0 w-full z-50 transition-all duration-300 border-none outline-none ${
-        scrolled
-          ? "bg-[#06150c]/95 backdrop-blur-xl py-2.5 sm:py-3.5 shadow-2xl shadow-black/80"
-          : "bg-gradient-to-b from-black/90 via-black/50 to-transparent py-3 sm:py-5"
-      }`}
+      className={`fixed top-0 left-0 right-0 w-full z-50 transition-all duration-300 border-none outline-none ${scrolled
+        ? "bg-[#06150c]/95 backdrop-blur-xl py-2.5 sm:py-3.5 shadow-2xl shadow-black/80"
+        : "bg-gradient-to-b from-black/90 via-black/50 to-transparent py-3 sm:py-5"
+        }`}
     >
       <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-          
+
           {/* Logo & Brand Tagline — Mobile Sized */}
           <Link
             href="/"
@@ -65,8 +64,8 @@ export default function Navbar() {
               <span className="font-serif-title font-bold text-lg sm:text-2xl text-white tracking-tight group-hover:text-[#e8d28a] transition-colors drop-shadow-sm leading-tight">
                 KLM <span className="text-[#c9a84c]">Energy</span>
               </span>
-              <span className="text-[8.5px] sm:text-[10px] lg:text-[11px] font-semibold tracking-widest text-[#a0b8a8] uppercase -mt-0.5 whitespace-nowrap">
-                Think Positive. Think Renewable.
+              <span className="text-[8px] sm:text-[10px] lg:text-[11px] font-semibold tracking-widest text-[#a0b8a8] uppercase -mt-0.5 whitespace-nowrap">
+                Think Positive. Think Renewable Energy.
               </span>
             </div>
           </Link>
@@ -79,11 +78,10 @@ export default function Navbar() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className={`relative text-xs sm:text-sm font-semibold px-4 py-2 rounded-full transition-all duration-300 ${
-                    isActive
-                      ? "text-[#06150c] bg-gradient-to-r from-[#c9a84c] to-[#e8d28a] shadow-md shadow-[#c9a84c]/20 font-bold"
-                      : "text-gray-200 hover:text-[#c9a84c] hover:bg-white/5"
-                  }`}
+                  className={`relative text-xs sm:text-sm font-semibold px-4 py-2 rounded-full transition-all duration-300 ${isActive
+                    ? "text-[#06150c] bg-gradient-to-r from-[#c9a84c] to-[#e8d28a] shadow-md shadow-[#c9a84c]/20 font-bold"
+                    : "text-gray-200 hover:text-[#c9a84c] hover:bg-white/5"
+                    }`}
                 >
                   {link.name}
                 </Link>
@@ -122,9 +120,8 @@ export default function Navbar() {
 
       {/* Mobile Glass Overlay Drawer */}
       <div
-        className={`lg:hidden fixed inset-x-0 top-[54px] sm:top-[68px] bg-[#06150c]/98 backdrop-blur-2xl border-b border-[#c9a84c]/20 transition-all duration-300 ease-in-out overflow-hidden shadow-2xl ${
-          mobileMenuOpen ? "max-h-[480px] opacity-100 py-5" : "max-h-0 opacity-0 py-0"
-        }`}
+        className={`lg:hidden fixed inset-x-0 top-[54px] sm:top-[68px] bg-[#06150c]/98 backdrop-blur-2xl border-b border-[#c9a84c]/20 transition-all duration-300 ease-in-out overflow-hidden shadow-2xl ${mobileMenuOpen ? "max-h-[480px] opacity-100 py-5" : "max-h-0 opacity-0 py-0"
+          }`}
       >
         <div className="max-w-7xl mx-auto px-5 flex flex-col gap-2.5">
           {navLinks.map((link) => {
@@ -134,9 +131,8 @@ export default function Navbar() {
                 key={link.name}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`text-base font-semibold transition-colors py-3 px-1 border-b border-white/10 flex items-center justify-between min-h-[44px] ${
-                  isActive ? "text-[#c9a84c] font-bold" : "text-[#f8f6f0] active:text-[#c9a84c]"
-                }`}
+                className={`text-base font-semibold transition-colors py-3 px-1 border-b border-white/10 flex items-center justify-between min-h-[44px] ${isActive ? "text-[#c9a84c] font-bold" : "text-[#f8f6f0] active:text-[#c9a84c]"
+                  }`}
               >
                 <span>{link.name}</span>
                 {isActive && <span className="w-2 h-2 rounded-full bg-[#c9a84c]" />}
