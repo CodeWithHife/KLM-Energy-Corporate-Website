@@ -20,7 +20,7 @@ import {
 } from "../components/Icons";
 
 export default function ServicesPage() {
-  const whatsappNumber = "2348034713400";
+  const whatsappNumber = "2349073234803";
 
   const solarPackages = [
     {

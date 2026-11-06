@@ -129,7 +129,7 @@ function getPackageRecommendation(totalWatts: number) {
 
 export default function EnergyCalculatorPage() {
   const [quantities, setQuantities] = useState<ApplianceQty>({});
-  const whatsappNumber = "2348034713400";
+  const whatsappNumber = "2349073234803";
 
   const totalWatts = useMemo(() => {
     let total = 0;

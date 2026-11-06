@@ -137,7 +137,7 @@ export default function MerchandisePage() {
           {/* 4 Merchandise Grid Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
             {merchItems.map((item, idx) => {
-              const whatsappUrl = `https://wa.me/2348034713400?text=${encodeURIComponent(item.whatsappMsg)}`;
+              const whatsappUrl = `https://wa.me/2349073234803?text=${encodeURIComponent(item.whatsappMsg)}`;
               const isFree = item.price.includes("FREE");
               return (
                 <ScrollReveal key={item.id} direction="up" delay={150 + idx * 100}>
@@ -232,7 +232,7 @@ export default function MerchandisePage() {
               We provide bulk customized polo shirts, executive caps, ceramic drinkware, and official team gear tailored for corporate events, clean energy campaigns, and client gifts.
             </p>
             <a
-              href="https://wa.me/2348034713400?text=Hello%20KLM%20Energy,%20I%20would%20like%20to%20inquire%20about%20bulk%20customized%20merchandise."
+              href="https://wa.me/2349073234803?text=Hello%20KLM%20Energy,%20I%20would%20like%20to%20inquire%20about%20bulk%20customized%20merchandise."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#c9a84c] via-[#d4b65b] to-[#b8942e] text-[#06150c] font-extrabold text-sm uppercase tracking-wider shadow-xl hover:shadow-[#c9a84c]/40 hover:scale-105 transition-all duration-300"

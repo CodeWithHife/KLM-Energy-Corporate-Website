@@ -15,12 +15,10 @@ export default function Contact() {
     message: "",
   });
 
-  const whatsappNumber = "2348034713400";
-  const displayPhone = "+234 803 471 3400";
+  const whatsappNumber = "2349073234803";
+  const displayPhone = "+234 907 323 4803";
   const phones = [
-    { num: "2348034713400", label: "+234 803 471 3400" },
-    { num: "2349073234803", label: "+234 907 323 4803" },
-    { num: "2349044527422", label: "+234 904 452 7422" },
+    { num: "09073234803", label: "+234 907 323 4803" },
   ];
 
   const handleSubmit = (e: React.FormEvent) => {

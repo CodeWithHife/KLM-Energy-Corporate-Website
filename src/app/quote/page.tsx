@@ -24,7 +24,7 @@ export default function GetQuotePage() {
   const [message, setMessage] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
-  const whatsappNumber = "2348034713400";
+  const whatsappNumber = "2349073234803";
   const officialEmail = "klmenergy06@gmail.com";
 
   const handleWhatsAppSubmit = (e: React.FormEvent) => {
@@ -325,7 +325,7 @@ export default function GetQuotePage() {
                       className="w-full py-4 rounded-xl bg-gradient-to-r from-emerald-600 via-[#c9a84c] to-[#b8942e] text-[#06150c] font-extrabold text-sm uppercase tracking-wider shadow-xl shadow-[#c9a84c]/30 hover:shadow-[#c9a84c]/50 hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 flex items-center justify-center gap-2.5"
                     >
                       <WhatsApp className="w-5 h-5 fill-current" />
-                      <span>Submit Quote via WhatsApp (+234 803 471 3400)</span>
+                      <span>Submit Quote via WhatsApp (+234 907 323 4803)</span>
                     </button>
 
                     <a

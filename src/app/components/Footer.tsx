@@ -113,20 +113,8 @@ export default function Footer() {
             <ul className="space-y-3 text-sm text-[#b8d4c2]">
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-[#c9a84c] shrink-0" />
-                <a href="tel:2348034713400" className="hover:text-[#c9a84c] transition-colors">
-                  +234 803 471 3400
-                </a>
-              </li>
-              <li className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-[#c9a84c] shrink-0" />
-                <a href="tel:2349073234803" className="hover:text-[#c9a84c] transition-colors">
+                <a href="tel:09073234803" className="hover:text-[#c9a84c] transition-colors">
                   +234 907 323 4803
-                </a>
-              </li>
-              <li className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-[#c9a84c] shrink-0" />
-                <a href="tel:2349044527422" className="hover:text-[#c9a84c] transition-colors">
-                  +234 904 452 7422
                 </a>
               </li>
               <li className="flex items-center gap-3">
